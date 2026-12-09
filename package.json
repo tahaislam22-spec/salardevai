@@ -1,0 +1,20 @@
+{
+  "name": "salar-dev-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Salar Dev AI - 2D side-scrolling action platformer (HTML5 canvas) packaged for Android with Capacitor",
+  "scripts": {
+    "start": "npx --yes http-server www -p 8080 -c-1",
+    "android:setup": "node scripts/setup-android.mjs",
+    "sync": "npx cap sync android",
+    "apk": "node scripts/build-apk.mjs",
+    "apk:release": "node scripts/build-apk.mjs --release",
+    "open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.0",
+    "@capacitor/cli": "^7.4.0",
+    "@capacitor/core": "^7.4.0"
+  },
+  "engines": { "node": ">=20" }
+}

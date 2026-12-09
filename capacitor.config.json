@@ -1,0 +1,10 @@
+{
+  "appId": "com.friends.salardevai",
+  "appName": "Salar Dev AI",
+  "webDir": "www",
+  "backgroundColor": "#79c7f0",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#79c7f0"
+  }
+}
