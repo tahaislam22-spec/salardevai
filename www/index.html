@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#79c7f0">
+<meta name="format-detection" content="telephone=no">
+<title>Salar Dev AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="game" aria-label="Salar Dev AI game"></canvas>
+
+  <button id="btn-mute" class="icon-btn" aria-label="Toggle sound">&#128266;</button>
+
+  <!-- LOADING -->
+  <section id="screen-loading" class="screen show">
+    <div class="loader">
+      <div class="loader-title">SALAR DEV AI</div>
+      <div class="loader-bar"><i id="loader-fill"></i></div>
+      <div id="loader-text" class="loader-text">Loading sprites...</div>
+    </div>
+  </section>
+
+  <!-- START -->
+  <section id="screen-start" class="screen">
+    <h1 class="title"><span class="t1">SALAR DEV</span><span class="t2">AI</span></h1>
+    <button id="btn-start" class="big-btn glow">START</button>
+    <p class="subtitle">Beat 99 rivals &middot; face the final boss</p>
+  </section>
+
+  <!-- CHARACTER SELECT -->
+  <section id="screen-select" class="screen">
+    <h2 class="heading">CHOOSE YOUR HERO</h2>
+    <div id="cards" class="cards"></div>
+  </section>
+
+  <!-- VICTORY -->
+  <section id="screen-victory" class="screen">
+    <div class="victory-panel">
+      <h2 class="victory-title">VICTORY!</h2>
+      <p class="victory-sub">100/100 MARKS &mdash; SALAR DEV DEFEATED</p>
+      <div class="victory-buttons">
+        <button id="btn-again" class="big-btn glow">PLAY AGAIN</button>
+        <button id="btn-change" class="big-btn alt">CHANGE HERO</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOUCH CONTROLS -->
+  <div id="controls">
+    <button id="btn-left"  class="pad" data-k="left"   aria-label="Move left">&#9664;</button>
+    <button id="btn-right" class="pad" data-k="right"  aria-label="Move right">&#9654;</button>
+    <button id="btn-atk"   class="act atk"  data-k="attack" aria-label="Attack"><span>PUNCH</span></button>
+    <button id="btn-jump"  class="act jump" data-k="jump"   aria-label="Jump"><span>JUMP</span></button>
+  </div>
+
+  <div id="rotate"><div><div class="rot-icon">&#128241;</div>Rotate your device<br>to landscape</div></div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
